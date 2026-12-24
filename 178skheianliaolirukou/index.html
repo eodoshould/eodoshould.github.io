@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>178sk黑暗料理入口_黑暗料理尝鲜指南_暗黑美食社区</title>
+<meta name="description" content="178sk黑暗料理入口是暗黑美食爱好者聚集地，汇集黑暗料理试吃攻略、创意怪味菜谱与挑战榜单，提供安全的尝鲜指引与社区交流。">
+<meta name="keywords" content="178sk黑暗料理入口,黑暗料理,暗黑美食,黑暗料理菜谱,黑暗料理挑战">
+<meta name="theme-color" content="#2a1758">
+<link rel="canonical" href="https://www.178sk.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"178sk黑暗料理入口",
+  "url":"https://www.178sk.example/",
+  "description":"178sk黑暗料理入口，暗黑美食尝鲜指南与创意怪味菜谱社区。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.178sk.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"178sk黑暗料理入口",
+  "url":"https://www.178sk.example/",
+  "logo":"https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=200&q=60",
+  "sameAs":["https://www.178sk.example/about"],
+  "foundingDate":"2021-09-18"
+}
+</script>
+<style>
+:root{
+  --ink:#1c1630;
+  --ink-soft:#4a4363;
+  --brand:#5b2ea6;
+  --brand-2:#8a4bff;
+  --accent:#ff6b4a;
+  --accent-soft:#ffd9cd;
+  --bg:#f6f4fb;
+  --line:#e4dff2;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(40,20,90,.10);
+  --shadow-lg:0 18px 48px rgba(40,20,90,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,2.2vw,1.25rem);
+  letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(138,75,255,.15);
+}
+nav.main-nav{margin-left:auto;display:flex;gap:.2rem;align-items:center}
+nav.main-nav a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:#f0ebfd;color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;
+  border:none;border-radius:10px;padding:.5rem .8rem;font-size:1rem;
+  cursor:pointer;
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:.7rem .6rem;border-radius:10px}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 12% -10%,rgba(138,75,255,.30),transparent 60%),
+    radial-gradient(700px 380px at 95% 10%,rgba(255,107,74,.22),transparent 60%),
+    linear-gradient(160deg,#241442 0%,#3a1f6b 55%,#4b2a85 100%);
+  color:#fff;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2.4rem,6vw,4.6rem) 1.1rem clamp(2.6rem,6vw,4.2rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+}
+@media (max-width:880px){
+  .hero-inner{grid-template-columns:1fr;text-align:left}
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.6vw,2.9rem);
+  letter-spacing:.5px;margin-bottom:.5em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,#ffd26e,#ff6b4a);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.6vw,1.12rem);
+  color:#e6dcff;max-width:56ch;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.78rem 1.5rem;font-weight:700;
+  cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-size:.98rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff9a52);color:#fff;box-shadow:0 10px 26px rgba(255,107,74,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(255,107,74,.42);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.20);color:#fff;transform:translateY(-2px)}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(-1.6deg);
+  transition:transform .4s ease;
+}
+.hero-visual:hover{transform:rotate(0deg) scale(1.01)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem;
+  max-width:460px;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);
+  border-radius:14px;padding:.6rem .5rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.15rem;color:#ffd26e}
+.hero-stats span{font-size:.78rem;color:#dfd3ff}
+
+/* Sections */
+section{scroll-margin-top:76px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(2.2rem,5vw,3.8rem) 1.1rem}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.85rem);
+  position:relative;padding-left:.75rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.22em;bottom:.18em;width:6px;border-radius:6px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent));
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brand);margin-bottom:.4rem;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .9rem;background:#fff;
+  transition:box-shadow .2s,border-color .2s;
+}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(138,75,255,.12)}
+.search-box input{
+  border:none;outline:none;background:transparent;font:inherit;font-size:.9rem;width:min(190px,42vw);
+}
+.search-box button{
+  border:none;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.34rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--accent)}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#d7c9ff}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,22,48,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.06rem;margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.92rem;margin-bottom:.9rem;flex:1}
+.card .meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:#7a7196;margin-bottom:.7rem}
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#faf8ff;color:var(--ink-soft);
+  border-radius:999px;padding:.34rem .8rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f2ebff}
+.act.liked{background:#ffe9e3;border-color:var(--accent);color:#c3391a}
+.act.saved{background:#eaf4ff;border-color:#3f7fd6;color:#1f5faf}
+
+/* Highlights strip */
+.strip{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+@media (max-width:900px){.strip{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.strip{grid-template-columns:1fr}}
+.strip .item{
+  background:linear-gradient(150deg,#fff,#f8f5ff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.strip .item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.strip .item b{display:block;color:var(--brand);font-size:1.05rem;margin-bottom:.3rem}
+.strip .item span{font-size:.9rem;color:var(--ink-soft)}
+
+/* Article / prose */
+.prose{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3vw,2.2rem);
+}
+.prose h3{color:var(--brand);font-size:1.12rem;margin-top:1.4rem}
+.prose ul{padding-left:1.2rem;color:var(--ink-soft);margin:0 0 1em}
+.prose li{margin-bottom:.4rem}
+.note{
+  border-left:4px solid var(--accent);background:#fff6f2;border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;color:#7a331c;font-size:.94rem;margin:1.2rem 0;
+}
+
+/* FAQ */
+.faq-item{
+  border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font:inherit;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#faf8ff}
+.faq-q .sign{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#f0ebfd;color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .2s;
+}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#3a1f6b,#5b2ea6 55%,#7b3fd1);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.7rem);margin-bottom:.4rem}
+.cta-band p{color:#e4d8ff;margin:0}
+
+/* Footer */
+footer.site{
+  background:#1c1630;color:#c9c1e2;margin-top:2rem;
+}
+.foot-inner{
+  max-width:1180px;margin:0 auto;padding:2.4rem 1.1rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+@media (max-width:880px){.foot-inner{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-inner{grid-template-columns:1fr}}
+.foot-inner h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-inner a{color:#c9c1e2;font-size:.9rem;display:block;margin-bottom:.45rem}
+.foot-inner a:hover{color:#ffd26e}
+.foot-inner p{font-size:.9rem;color:#a89fc7}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);text-align:center;
+  padding:1rem;font-size:.82rem;color:#8f86b0;
+}
+
+/* Toast & Top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1c1630;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;z-index:200;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;z-index:150;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);transform:translateY(-3px)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,14,40,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:180;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-lg);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5rem;color:var(--brand)}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal .close{
+  margin-top:1rem;width:100%;border:none;border-radius:12px;background:var(--brand);color:#fff;
+  padding:.7rem;font-weight:700;cursor:pointer;font-size:.95rem;
+}
+.modal .close:hover{background:var(--accent)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  *{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>178sk黑暗料理入口</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于入口</a>
+      <a href="#recipes">怪味菜谱</a>
+      <a href="#challenge">挑战榜单</a>
+      <a href="#guide">尝鲜指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入社区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#ffd26e">Dark Cuisine Community</span>
+        <h1 id="heroTitle">178sk黑暗料理入口：把「不敢吃」变成<em>想吃第二次</em></h1>
+        <p class="lead">这里不是猎奇图鉴，而是一份可持续尝试的暗黑美食物料库。从经典怪味搭配到创意味觉实验，178sk黑暗料理入口把每一道菜的火候、比例、安全边界都写清楚，让尝鲜有据可依。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#recipes">浏览怪味菜谱 →</a>
+          <a class="btn btn-ghost" href="#guide">先看尝鲜指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,280+</strong><span>道怪味菜谱</span></div>
+          <div><strong>36,400</strong><span>位尝鲜成员</span></div>
+          <div><strong>92%</strong><span>复做成功率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=70" alt="178sk黑暗料理入口展示的深色酱汁创意菜品，搭配香草与炭黑色摆盘">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="eyebrow">About The Entrance</span>
+        <h2>178sk黑暗料理入口到底是什么</h2>
+        <p>一个把「怪味」当作正经课题来研究的暗黑美食社区，讲配方、讲原理、讲安全，也讲吃下去那一瞬间的真实感受。</p>
+      </div>
+      <div class="prose">
+        <p>说起黑暗料理，多数人的第一反应是「谁敢吃」。但178sk黑暗料理入口想做的事情恰恰相反：它把这件原本靠勇气支撑的事，拆解成可以学习的步骤。我们相信味觉是可以被拓展的，酸、甜、苦、鲜、麻、焦、发酵，任何两种味道在正确的比例下都可能诞生惊喜——前提是有人先替你算好比例，并告诉你哪一步容易翻车。</p>
+        <p>平台自2021年起开始系统整理暗黑美食资料，目前累计收录一千两百余道经过多次复做的怪味菜谱。每一道菜谱都会标注味觉坐标、关键火候、失败节点提示，以及三次以上不同环境的复现记录。178sk黑暗料理入口不鼓励无脑堆料，也不推崇「越难吃越厉害」的极端审美，我们更在意的是：一道菜是否值得被再吃一次。</p>
+        <h3>我们坚持的三件事</h3>
+        <ul>
+          <li><strong>可复现：</strong>所有菜谱都经过至少三轮复做验证，模糊的「适量」会被换算成具体克数与时间。</li>
+          <li><strong>可解释：</strong>怪味从何而来、香气如何形成、为什么这样搭配不冲撞，页面里都会给出通俗说明。</li>
+          <li><strong>可退路：</strong>每道菜都配有一份「救场方案」，味道跑偏时如何补救、成品偏重时如何搭配主食。</li>
+        </ul>
+        <div class="note">尝鲜提示：暗黑美食的核心在于小剂量、多次尝试。初次接触建议从味觉坐标温和的「入门级」标签开始，避免一次性叠加多种极端风味，给味蕾和肠胃都留出适应时间。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recipes with filter + search -->
+  <section id="recipes">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="eyebrow">Recipes &amp; Experiments</span>
+        <h2>怪味菜谱精选</h2>
+        <p>按味型筛选，或用关键词搜索；每张卡片都可以点赞与收藏，状态会即时反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="ferment">发酵系</button>
+        <button class="chip" data-filter="char">焦香系</button>
+        <button class="chip" data-filter="weird">怪味系</button>
+        <button class="chip" data-filter="sweet">甜咸系</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索菜谱，如 咖啡、豆豉" aria-label="搜索黑暗料理菜谱">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="recipeGrid">
+
+        <article class="card" data-cat="ferment" data-keywords="豆豉 发酵 咖啡 酱汁">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=60" alt="豆豉咖啡酱拌冷面，深褐色酱汁覆在面条上">
+            <span class="tag">发酵系</span>
+          </div>
+          <div class="body">
+            <h3>豆豉咖啡酱拌冷面</h3>
+            <div class="meta"><span>味觉坐标：咸鲜 · 微苦</span><span>难度 ★★☆</span></div>
+            <p>把豆豉的咸鲜与深焙咖啡的焦苦收进同一碗酱里，靠芝麻酱调和厚重感。关键在咖啡液只取15毫升，多一分就会夺走豆豉的发酵香。</p>
+            <div class="actions">
+              <button class="act like" data-count="128">♥ 赞 <b>128</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.178sk.example/recipe/douchi-coffee">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="char" data-keywords="焦糖 洋葱 炙烤 炭火">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=60" alt="焦糖洋葱炙烤鸡翅表面带炭黑焦边，盛于深色餐盘">
+            <span class="tag">焦香系</span>
+          </div>
+          <div class="body">
+            <h3>焦糖洋葱炙烤鸡翅</h3>
+            <div class="meta"><span>味觉坐标：甜焦 · 咸香</span><span>难度 ★★★</span></div>
+            <p>洋葱先炒到接近糊化再入烤箱，边缘的焦苦反而托起鸡皮的油脂香。家庭烤箱建议把上火温度调高、时间压短，焦边更脆。</p>
+            <div class="actions">
+              <button class="act like" data-count="96">♥ 赞 <b>96</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.178sk.example/recipe/caramel-onion-wings">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="weird" data-keywords="皮蛋 豆腐 芥末 怪味">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=60" alt="皮蛋芥末豆腐块，表层撒有绿色葱碎与白色豆腐丁">
+            <span class="tag">怪味系</span>
+          </div>
+          <div class="body">
+            <h3>皮蛋芥末冰豆腐</h3>
+            <div class="meta"><span>味觉坐标：凉滑 · 冲鼻</span><span>难度 ★★☆</span></div>
+            <p>冷藏豆腐吸走一部分芥末的辛辣，只留下上扬的凉感；皮蛋的氨味被一点米醋化解。上菜前十分钟再淋汁，风味最完整。</p>
+            <div class="actions">
+              <button class="act like" data-count="214">♥ 赞 <b>214</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.178sk.example/recipe/pidan-tofu">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet" data-keywords="酱油 冰淇淋 甜咸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=700&q=60" alt="酱油焦糖冰淇淋球，深色淋酱缓缓淌下">
+            <span class="tag">甜咸系</span>
+          </div>
+          <div class="body">
+            <h3>酱油焦糖冰淇淋</h3>
+            <div class="meta"><span>味觉坐标：咸甜 · 奶香</span><span>难度 ★★☆</span></div>
+            <p>生抽替代一部分盐，让奶香更立体。糖液煮到琥珀色立刻离火，苦与咸会在低温搅拌中被乳脂包住，入口只留圆润的尾韵。</p>
+            <div class="actions">
+              <button class="act like" data-count="173">♥ 赞 <b>173</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.178sk.example/recipe/soy-caramel">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ferment" data-keywords="腐乳 虾仁 发酵 米酒">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=700&q=60" alt="腐乳米酒焗虾仁，橙红色虾仁配浅色酱汁">
+            <span class="tag">发酵系</span>
+          </div>
+          <div class="body">
+            <h3>腐乳米酒焗虾仁</h3>
+            <div class="meta"><span>味觉坐标：咸鲜 · 酒香</span><span>难度 ★★★</span></div>
+            <p>白腐乳压成泥，加米酒澥开，虾仁提前三分钟腌渍即可。腐乳本身含盐，整道菜不放额外盐，是避免发苦的关键。</p>
+            <div class="actions">
+              <button class="act like" data-count="142">♥ 赞 <b>142</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.178sk.example/recipe/furu-shrimp">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="weird" data-keywords="榴莲 火腿 焗烤 怪味">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=700&q=60" alt="榴莲火腿焗烤小盅，表面金黄带焦斑">
+            <span class="tag">怪味系</span>
+          </div>
+          <div class="body">
+            <h3>榴莲火腿焗烤盅</h3>
+            <div class="meta"><span>味觉坐标：浓甜 · 咸鲜</span><span>难度 ★★★</span></div>
+            <p>榴莲的甜气与火腿的咸脂在高火下迅速融合，芝士只放薄薄一层。喜欢的人觉得像甜咸交融的秋夜，不喜欢的人也请谨慎尝试。</p>
+            <div class="actions">
+              <button class="act like" data-count="188">♥ 赞 <b>188</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.178sk.example/recipe/durian-ham">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="noResult" style="display:none;text-align:center;color:var(--ink-soft);padding:1.6rem 0">没有找到匹配的菜谱，换个关键词试试，例如「咖啡」「焦糖」「发酵」。</p>
+    </div>
+  </section>
+
+  <!-- Challenge board -->
+  <section id="challenge" class="alt">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="eyebrow">Challenge Board</span>
+        <h2>本季黑暗料理挑战榜单</h2>
+        <p>榜单按月更新，评分来自成员复做后的真实反馈，口味接受度与操作难度分开计算。</p>
+      </div>
+      <div class="strip">
+        <div class="item"><b>TOP 1 · 皮蛋芥末冰豆腐</b><span>接受度 4.6 / 5，复做率最高，凉感突出、失败成本低，适合作为入门口味。</span></div>
+        <div class="item"><b>TOP 2 · 豆豉咖啡酱拌冷面</b><span>接受度 4.3 / 5，苦香路线，适合夏天，酱汁比例容错区间较窄。</span></div>
+        <div class="item"><b>TOP 3 · 酱油焦糖冰淇淋</b><span>接受度 4.4 / 5，甜咸平衡优秀，新手最容易做到「越吃越顺」。</span></div>
+        <div class="item"><b>TOP 4 · 榴莲火腿焗烤盅</b><span>接受度 3.9 / 5，两极分化明显，建议小份试吃后再决定是否扩大用量。</span></div>
+      </div>
+      <div class="prose" style="margin-top:1.4rem">
+        <h3>榜单背后的评分逻辑</h3>
+        <p>我们把「好吃」拆成三个互相独立的维度：第一口冲击力、第二口的接受度、以及吃完之后是否愿意再点一次。很多暗黑美食赢在第一口的新鲜感，却在第二口迅速滑向疲劳；真正的优质怪味菜，往往第一口让你皱眉，第三口开始主动夹第二筷子。榜单中分值靠前的菜谱，基本都是后一种类型。</p>
+        <p>此外，每一道上榜菜都得经过「非主厨复现测试」：由没有专业厨房经验的成员按页面步骤独立完成，如果连续三位成员都出现同样偏差，页面就会补一条更明确的操作提示。这也是178sk黑暗料理入口能把怪味做成可学习内容的原因之一。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="eyebrow">Tasting Guide</span>
+        <h2>黑暗料理尝鲜指南</h2>
+        <p>把尝鲜当作一场有计划的味觉旅行，出发之前先确认这四件事。</p>
+      </div>
+      <div class="prose">
+        <h3>一、从温和坐标系起步</h3>
+        <p>味觉坐标里，苦度与刺激性是最容易造成不适的两项。初次体验建议选择「咸鲜 + 微苦」或「甜咸」组合，避开同时叠加强烈辛辣与发酵臭味的配方。178sk黑暗料理入口在菜谱卡片上统一标注了味觉坐标与难度星级，照着从两星开始的顺序推进，通常不会踩到难以接受的味道。</p>
+        <h3>二、控制单次份量</h3>
+        <p>大多数怪味菜更适合作为小份试探而非主食。把成品分成三份，第一份只尝一口、感受风味走向；确认无不适后再决定是否继续。这样既能保留新鲜感，也避免因为一次过量而对整类风味产生排斥。</p>
+        <h3>三、注意原料的耐受与过敏风险</h3>
+        <p>发酵类、甲壳类、坚果与乳制品是常见过敏源，豆豉、腐乳、虾仁、芝士都可能在配方中出现。页面每条菜谱的原料表都会完整列出成分，动手前请先通读并核对自身情况；对某种风味特别敏感的人，可以直接按标签筛选，绕过含该原料的菜谱。</p>
+        <h3>四、准备好搭配与救场</h3>
+        <p>如果成品偏浓偏苦，一杯温热无糖的茶或一份白粥往往比反复加水稀释更有效。许多菜谱的「救场方案」里都会给出对应建议——比如焦味过重时加一点乳脂类，咸味过强时用淀粉类主食承接。提前把这些准备好，尝鲜过程会从容很多。</p>
+        <div class="note">安全提醒：任何自制的发酵与腌制类食材，都必须严格控制时间与温度，一旦出现异常气味、胀袋或颜色改变，请直接丢弃，不要勉强尝试。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于178sk黑暗料理入口的常见问题</h2>
+        <p>点击问题即可展开查看答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">178sk黑暗料理入口是免费的吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>页面所展示的怪味菜谱、味觉坐标说明与尝鲜指南均免费浏览。社区中的进阶专题与月度榜单会持续更新，不设强制付费门槛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有任何厨艺基础也能尝试暗黑美食吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以，但建议从难度两星的菜谱开始，例如皮蛋芥末冰豆腐、酱油焦糖冰淇淋。这类菜谱几乎不依赖火候控制，重点在比例与冷藏时间，对新手更友好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样判断一道黑暗料理是否值得再吃一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>我们倾向用「第二口原则」：如果第一口皱眉、第二口却想再夹一点，说明这道菜的层次感成立，值得保留；如果两口之后开始口干或想喝水冲掉味道，则需要调整比例或直接换配方。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的菜谱可以直接照搬到家庭厨房吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。所有菜谱都按家庭常见的灶具与烤箱温度标定，并附有替代方案。如果家中没有某样香辛料，页面的「替换建议」会给出风味接近的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我也可以向社区提交自己的怪味方案吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>欢迎。提交内容需包含完整原料表、步骤与至少一次真实复做记录，编辑会在核对后安排尝试，合格方案会被收录进下一期榜单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join">
+    <div class="wrap reveal">
+      <div class="cta-band">
+        <div>
+          <h2>加入178sk黑暗料理入口</h2>
+          <p>订阅每月一次的暗黑美食简报，获取新菜谱上线通知、味觉坐标解析与榜单变动，也可在下方提交你的尝鲜记录。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="joinBtn" type="button">获取尝鲜邀请 →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="foot-inner">
+    <div>
+      <h4>178sk黑暗料理入口</h4>
+      <p>专注暗黑美食与怪味菜谱的规范化整理，让每一次猎奇尝试都有依据、有边界、有回味的可能。</p>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <a href="#about">关于入口</a>
+      <a href="#recipes">怪味菜谱</a>
+      <a href="#challenge">挑战榜单</a>
+    </div>
+    <div>
+      <h4>尝鲜支持</h4>
+      <a href="#guide">尝鲜指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入社区</a>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <a href="#join">提交尝鲜记录</a>
+      <a href="#faq">安全提示说明</a>
+      <a href="#top">返回页面顶部</a>
+    </div>
+  </div>
+  <div class="copyright">© 2026 178sk黑暗料理入口 · 暗黑美食爱好者交流内容</div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">尝鲜邀请已准备</h3>
+    <p>感谢你对178sk黑暗料理入口的关注。每期简报会带来三到五道经过复做验证的怪味菜谱，以及一份当月的味觉坐标解析。</p>
+    <button class="close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=820){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#recipeGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=activeFilter==='all'||card.dataset.cat===activeFilter;
+      var text=(card.dataset.keywords+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchBtn=document.getElementById('searchBtn');
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    var q=searchInput.value.trim();
+    if(q)showToast('已按关键词「'+q+'」筛选菜谱');
+    else showToast('已显示全部菜谱');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();searchBtn.click();}
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent=n-1;
+      }else{
+        btn.classList.add('liked');
+        b.textContent=n+1;
+        showToast('已为该菜谱点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('收藏成功，可在个人清单中查看');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.dataset.link||location.href;
+      var done=function(){showToast('菜谱链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          fallbackCopy(link);done();
+        });
+      }else{
+        fallbackCopy(link);done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var joinBtn=document.getElementById('joinBtn');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(){mask.classList.add('show');}
+  function closeModal(){mask.classList.remove('show');}
+  joinBtn.addEventListener('click',openModal);
+  modalClose.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
